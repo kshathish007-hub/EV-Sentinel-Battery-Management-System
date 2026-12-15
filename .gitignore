@@ -1,0 +1,4 @@
+build*/
+*.o
+*.a
+evsentinel_report.md
